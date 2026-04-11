@@ -26,4 +26,9 @@ public interface EventMapper {
     UpdateTicketTypeRequest fromDto(UpdateTicketTypeRequestDto dto);
     UpdateTicketTypeRequestDto toUpdateTicketTypeRequestDto(TicketType ticketType);
     UpdateEventResponseDto toUpdateEventResponseDto(Event event);
+
+    ListPublishedEventResponseDto toListPublishedEventResponseDto(Event event);
+
+    GetPublishedEventDetailsTicketTypesResponseDto toGetPublishedEventDetailsTicketTypesResponse(TicketType ticketType);
+    GetPublishedEventDetailsResponseDto toGetPublishedEventDetailsResponseDto(Event event);
 }
